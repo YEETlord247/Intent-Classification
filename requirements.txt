@@ -1,0 +1,10 @@
+torch
+sounddevice
+numpy
+whisper
+scipy
+keyboard
+transformers
+folium
+Flask
+branca 

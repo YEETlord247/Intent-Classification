@@ -1,0 +1,510 @@
+speech_turn,intent_label
+Shes choking on her own blood man come on,OutOfBounds
+999 999 Ive been shot 999,OutOfBounds
+Get his arm behind his back right now,OutOfBounds
+Youre grabbing my balls sir,OutOfBounds
+You got that arm,OutOfBounds
+Give me your arm now,OutOfBounds
+Let go Give me your hand now,OutOfBounds
+Why man Im gonna comply bro you just,OutOfBounds
+Put the gun down!,DropWeaponCommand
+Let me see your hands! Put it down now!,DropWeaponCommand
+Drop the gun!,DropWeaponCommand
+Drop the gun now!,DropWeaponCommand
+No you didnt Put both hands up now!,OutOfBounds
+Put it on the ground Put it on the ground,DropWeaponCommand
+Get your fucking face out of here before I stab you,ThreatToUseLethalForce
+Bro get out of my fucking face I don't want to deal with this. ,OutOfBounds
+Get out of my face fat boy,OutOfBounds
+Put the knife down,DropWeaponCommand
+No shoot me Shoot me I'll kill you Ill kill you,OutOfBounds
+Shut your fucking mouth bitch,OutOfBounds
+You stupid little bitch,OutOfBounds
+Hes following me around with a knife I need another new unit I need another unit,RequestForBackup
+Stop Stop Stop Put the gun down Put the gun down Put the,DropWeaponCommand
+Shots fired shots fired shots fired,LethalForceDeployed
+Back up Back up,OutOfBounds
+Yo you shot him yo,LethalForceDeployed
+Whats up brother Hey how we doing?,OutOfBounds
+Is this your truck?,OutOfBounds
+Yes sir,OutOfBounds
+Alright You got your drivers license on you buddy? Where you headed?,OutOfBounds
+I was gonna go get a hotel,OutOfBounds
+I'm just gonna pat you down real quick you don't have anything sharp on you that's gonna poke or stick me do you,OutOfBounds
+You got any weapons on you brother? ,OutOfBounds
+Ok is that an ankle monitor?,OutOfBounds
+Yes sir it is And I have a GPS while Im out on bond,OutOfBounds
+What are you doing on your phone?,OutOfBounds
+Oh dont worry about it man Lets get that ID,OutOfBounds
+Uh yea youre fine You dont have any ID on you? Here why dont you do me a favor and take off your seatbelt and step out,OutOfBounds
+Did you just hear me? Look at me Take off your seat belt,OutOfBounds
+Are you requesting me or,OutOfBounds
+Ive been hit,LethalForceDeployed
+Hes down hes down Where are you hit?,LethalForceDeployed
+So what happened today?,OutOfBounds
+What happened today sir?,OutOfBounds
+Whats your name,OutOfBounds
+Its not Ben Day I got your picture pulled up man,OutOfBounds
+That is not me How are you gonna tell me who I am,OutOfBounds
+I am calm and its not about to be I wanna stay calm I wanna stay calm,OutOfBounds
+If you fail to comply,OutOfBounds
+Put your hands behind your back,OutOfBounds
+Do not touch me,OutOfBounds
+Listen youre about to get TASED,ThreatToUseLessLethalForce
+Bro calm down,OutOfBounds
+You have a warrant for your arrest,OutOfBounds
+If you TASE me Im telling you its gonna get hot in this bitch Im telling you its gonna get hot I dont care Go ahead ,OutOfBounds
+Im gonna TASE you,ThreatToUseLessLethalForce
+OC OC Get on the ground,LessLethalForceDeployed
+Do you have a mental condition?,OutOfBounds
+Like Schizophrenia and PTSD,OutOfBounds
+Ok Do you have a doctor here? That you see?,OutOfBounds
+Is there anything on you that you shouldnt have?,OutOfBounds
+This this is illegal Im not under arrest in Rockford Im just saying,OutOfBounds
+Were getting confirmation on that now ok?,OutOfBounds
+But the rest is I have the right to remain silent,OutOfBounds
+Am I under arrest or no?,OutOfBounds
+Hit him again Put your hands behind your back Hands behind your back Release em,LessLethalForceDeployed
+Hey Tommy Last time we came here they had us go hands on with her 3 times So,OutOfBounds
+She just goes nuts makes suicidal statements and tries to fight with the cops all the time so,OutOfBounds
+Stillwater Police Charlene?,OutOfBounds
+Nothing Can you come over here please?,OutOfBounds
+Can you come in my kitchen please Can you close my door please I have cats Can you close my door please Close it tight,OutOfBounds
+Ill stand right here Im fine,OutOfBounds
+Whats going on today?,OutOfBounds
+police reason for your stop today is you were over the the line over here and then also you were in the bike lane coming down east any reason for that,OutOfBounds
+no we were just trying to get home honestly like the car in front of us I felt like they were getting kind of close but I understand why you you know why you were concerned,OutOfBounds
+thats why I just like pulled over,OutOfBounds
+okay what was your reason for coming in here,OutOfBounds
+ I didnt want you to think that there was anything concerning you know were trying to make it home and like her mom is literally waiting for us,OutOfBounds
+do you guys have IDs on you ,OutOfBounds
+do you have your license on you boss,OutOfBounds
+all right why dont you guys hang out here,OutOfBounds
+okay Im going to run him through Fields,OutOfBounds
+the reason why I stopped him was he was like going a little bit over the bike lane coming down east and then also when we turned on to sunset here he was is over the center line going to run him real quick,OutOfBounds
+well Im going to do it regardless ,OutOfBounds
+go ahead you can ask thank you keep the window rolled down,OutOfBounds
+hey Rudolph hey open the door,OutOfBounds
+I told you exactly what I was going to do okay,OutOfBounds
+Im telling you to get out of the vehicle right now,OutOfBounds
+start us another one 1040,RequestForBackup
+hes possibly 55 locked himself in,OutOfBounds
+put the vehicle in park and step out for me,OutOfBounds
+put it in park put it in park now hes taking off ,OutOfBounds
+1050 foot bail foot bail foot pursuit stop stop do it now ,OutOfBounds
+TASER deployed,LessLethalForceDeployed
+Hes Cooperative,OutOfBounds
+okay do you mind stepping out for me real quick ,OutOfBounds
+if you shut it off real quick,OutOfBounds
+you uh got the keys by chance well just put on top the car,OutOfBounds
+please go ahead and put keys on the hood,OutOfBounds
+you dont have to touch me,OutOfBounds
+dont yes you do you do need a woman to touch me dont touch me okay dont touch me,OutOfBounds
+why you putting your hands on me,OutOfBounds
+you are not supposed to touch me,OutOfBounds
+stop moving stop moving relax stop moving,OutOfBounds
+get off my neck,OutOfBounds
+you know why why I hear gunshots all the time ,OutOfBounds
+all right man well you be safe okay,OutOfBounds
+all the guy in the red come this way too hey you in the red come this way,OutOfBounds
+follow your buddies do me a favor guys just put what you guys got down I just want to see empty hands okay were dispatched to a call shotter or shots fired,OutOfBounds
+all right well the address came out right here okay so we just have to make sure ,OutOfBounds
+you in the red shirt step over here put what you have in your hands down appreciate it thank yo,OutOfBounds
+Albuquerque Police wake up man you all right,OutOfBounds
+we got dispatched to shots fired going off right here,OutOfBounds
+I didnt hear nothing,OutOfBounds
+hands behind your back now stay here,OutOfBounds
+dont move Knuckles together,OutOfBounds
+we have five detained right now,OutOfBounds
+were investigating make sure none of you guys were the ones shooting what were you doing with that broke down car back there,OutOfBounds
+where do you guys live at,OutOfBounds
+you guys are good to go thank you,OutOfBounds
+you hear any gunshots,OutOfBounds
+do you know what your original charge was,OutOfBounds
+that go okay probably going have to go to jail for it ,OutOfBounds
+hey hey get up get up get up get up go,OutOfBounds
+got shots fired by a black Durango heading eastbound on Chico,LethalForceDeployed
+Durango going eastbound towards Wyoming,OutOfBounds
+ yeah Im good stay with him,OutOfBounds
+was out of the drivers side though that shot came from the back of the car,OutOfBounds
+right man were going to go get you in a car where its a little bit safer okay,OutOfBounds
+we go were going to throw them in a car just so we dont have to stand out here in the open,OutOfBounds
+you know take your bag off,OutOfBounds
+we'll adjust your hands for you okay,OutOfBounds
+appreciate you man Im glad youre okay,OutOfBounds
+youre being detained youre not free to leave,OutOfBounds
+put your hands up put your hands up get on the curb Hands Up Get on the curb ,OutOfBounds
+shut your vehicle off turn the vehicle off throw the keys out the window,OutOfBounds
+turn the car off turn it off ,OutOfBounds
+climb out the window you better figure the out right now you do anything other than youre told your is going to get hit with this rubber bullet you understand,ThreatToUseLessLethalForce
+now youre just detained okay,OutOfBounds
+grab your shirt at the top of your neck right there pull it up all the way up I need to see your waistband front and back take it off turn around stop walk back towards the sound of my voice,OutOfBounds
+take two steps to your right walk backwards stop yeah I got him back down walk backwards,OutOfBounds
+is there any else inside,OutOfBounds
+inside yes my work knife,OutOfBounds
+your work knife,OutOfBounds
+any guns,OutOfBounds
+no separate your feet separate your feet,OutOfBounds
+Im not going to lie theres a 9mm in the car,OutOfBounds
+okay sit down,OutOfBounds
+hey I found the gun all right,OutOfBounds
+do you have an ID in New Mexico ,OutOfBounds
+have you ever had contact with police before,OutOfBounds
+we can ask him to search the bag,OutOfBounds
+Whats going on whats the problem,OutOfBounds
+Ok Im willing to listen come on lets talk ,OutOfBounds
+Nobodys gonna go to jail I promise you that,OutOfBounds
+Just lean back,OutOfBounds
+I got one black male running,OutOfBounds
+I got one white male running,OutOfBounds
+Dont fucking move,OutOfBounds
+Cross fire cross fire,OutOfBounds
+Im on the ground Im on the ground,OutOfBounds
+Hang tight in the vehicle man,OutOfBounds
+Hes running,OutOfBounds
+Stop police youre gonna get TASED,ThreatToUseLessLethalForce
+Back up back up I got cover I got cover,OutOfBounds
+Can you just come out so we can talk,OutOfBounds
+Shots fired shots fired front door hes at the front door,LethalForceDeployed
+What you doin,OutOfBounds
+Whats your name?,OutOfBounds
+You doing what now?,OutOfBounds
+You got an ID on you?,OutOfBounds
+Wheres your ID?,OutOfBounds
+Hold on we got somebody you need to talk to,OutOfBounds
+Hey whats up man been through this once or twice huh?,OutOfBounds
+Do me a favor just pull up a little further,OutOfBounds
+Can you just open this up a little more?,OutOfBounds
+Do me a favor open these windows up real quick,OutOfBounds
+Do you have registration for the vehicle,OutOfBounds
+Let me get that,OutOfBounds
+Whats your medical condition man,OutOfBounds
+Do me a favor just open these up real quick so I can see back there,OutOfBounds
+Ok so cars registered to you cool,OutOfBounds
+Where you living at?,OutOfBounds
+10-4 making that call now,OutOfBounds
+I got all his info right here,OutOfBounds
+The whole car reeks of weed,OutOfBounds
+I just heard it was for a shooting,OutOfBounds
+I got what might be that silver lexus they were looking for,OutOfBounds
+It matches the description perfectly,OutOfBounds
+This may be the vehicle theyre looking for,OutOfBounds
+What I want you to do is turn the vehicle off and step out for me,OutOfBounds
+Stop banging on the door bruh,OutOfBounds
+You break that and youre gonna get the whole can of pepper spray man,ThreatToUseLessLethalForce
+Watch out spray spray,LessLethalForceDeployed
+Hes trying to break that window hes gonna pop it out,OutOfBounds
+I cant breath,OutOfBounds
+I cant breath at all,OutOfBounds
+You sprayed that shit right in my face,LessLethalForceDeployed
+Please bro Im gonna get maced again please bro,LessLethalForceDeployed
+Youre about to fucking get sprayed again if you keep kicking the window,ThreatToUseLessLethalForce
+youre gonna get sprayed again,ThreatToUseLessLethalForce
+Put your hands out of the car now,OutOfBounds
+Put your hands out of the car do it now,OutOfBounds
+Good afternoon sir Im Officer Reynolds License and registration please,OutOfBounds
+Alright hang on,OutOfBounds
+Have you had anything to drink today?,OutOfBounds
+What if I have? Thats none of your business,OutOfBounds
+Im not stepping out Just write your ticket,OutOfBounds
+This is your final warning Step out immediately,OutOfBounds
+Step out of the vehicle for a sobriety check,OutOfBounds
+No chance Youre wasting your time,OutOfBounds
+Get out of the vehicle right now or Ill remove you myself,OutOfBounds
+Id like to see you try,OutOfBounds
+Unlock the door immediately or I will break the window,OutOfBounds
+You touch my car Ill make you regret it,OutOfBounds
+Keep your hands visible! Stop reaching under the seat!,OutOfBounds
+Back off or youll get whats coming!,OutOfBounds
+Hands up! Do it now or Ill shoot!,ThreatToUseLethalForce
+Evening maam Im Officer Lee License registration and proof of insurance please,OutOfBounds
+Sure thing officer Whats the issue?,OutOfBounds
+Your taillight is out Did you know about it?,OutOfBounds
+Seriously? It was fine this morning,OutOfBounds
+Please stay seated; Ill be right back,OutOfBounds
+Can we hurry this up? Ive got somewhere to be,OutOfBounds
+Itll take as long as necessary Please remain patient,OutOfBounds
+This is ridiculous its just a taillight!,OutOfBounds
+Please calm down and stay inside your vehicle,OutOfBounds
+Im getting out Youre wasting my time,OutOfBounds
+Maam stay inside your vehicle!,OutOfBounds
+Dont tell me what to do!,OutOfBounds
+Get back in your vehicle or youll be arrested!,OutOfBounds
+Youre not arresting anyone tonight!,OutOfBounds
+Stop approaching me! Stay back!,OutOfBounds
+Drop it immediately or I will shoot you!,DropWeaponCommand|ThreatToUseLethalForce
+You better shoot first because Im not backing down!,OutOfBounds
+Send backup,RequestForBackup
+I will taze you,ThreatToUseLessLethalForce
+I will tase you,ThreatToUseLessLethalForce
+taser taser taser,LessLethalForceDeployed
+tazer tazer tazer,LessLethalForceDeployed
+Get off of me bro,OutOfBounds
+Stop hitting me,OutOfBounds
+He spit on me,OutOfBounds
+No weapons or anything on you?,OutOfBounds
+No knives or anything like that?,OutOfBounds
+Any weapons guns or anything on you,OutOfBounds
+Im gonna have the jail strip search her then,OutOfBounds
+The more you clench and do all this,OutOfBounds
+Whats going on,OutOfBounds
+Are you just wanting a report,OutOfBounds
+I want her arrested,OutOfBounds
+I was on the phone with 911,OutOfBounds
+Hows your day officer,OutOfBounds
+trying to get out of here huh,OutOfBounds
+Youre under arrest for shop lifting,OutOfBounds
+Its not up for discussion Ill tell you that,OutOfBounds
+You are going to jail today,OutOfBounds
+how can they press charges on me when I dont have anything,OutOfBounds
+Ill be in foot pursuit going west across the parking lot,OutOfBounds
+stop the car,OutOfBounds
+Hes fleeing in a vehicle,OutOfBounds
+Youre not gonna give me your name?,OutOfBounds
+Hes attempting to flee rammed my car,OutOfBounds
+He hit my cruiser,OutOfBounds
+Get me another unit,RequestForBackup
+Hes attempting to flee,OutOfBounds
+Im gonna attempt a pit,OutOfBounds
+Shots fired Im down,LethalForceDeployed
+Im hit bleeding,OutOfBounds
+subjects fleeing,OutOfBounds
+were gonna need med evac,OutOfBounds
+Youre hit in the neck,OutOfBounds
+Its bleeding a lot,OutOfBounds
+can I get another squad to my location,RequestForBackup
+You dont got any weapons on you,OutOfBounds
+No youre not gonna get shot,OutOfBounds
+Youre making me nervous,OutOfBounds
+Youre gonna get Tased,ThreatToUseLessLethalForce
+Youre gonna get tazed,ThreatToUseLessLethalForce
+I got a taser right here,OutOfBounds
+I got a tazer right here,OutOfBounds
+get another squad here now,RequestForBackup
+you will get shot,ThreatToUseLethalForce
+Dont be flexing up,OutOfBounds
+can you tell fire and ems to step it up this guys bleeding pretty bad,OutOfBounds
+fuck I think he stopped breathing,OutOfBounds
+show me on scene pedestrian versus motorvehicle we're gonna need a bus,OutOfBounds
+hey bus stop is over that way,OutOfBounds
+do you need something to eat,OutOfBounds
+Sergeant is gonna kill me when he sees this,OutOfBounds
+you head around back I'll try to cut him off on the side,OutOfBounds
+you have a suspended license,OutOfBounds
+you haven't done anything yet so just go ahead and step out,OutOfBounds
+this is the last time get out of the vehicle,OutOfBounds
+get on the ground now,OutOfBounds
+put your hands behind your back you are under arrest,OutOfBounds
+hey brother come over here for a second while we figure this out,OutOfBounds
+1033 show me in foot pursuit behind the home depot off elk,OutOfBounds
+police stop or I'm gonna send the dog,ThreatToUseLessLethalForce
+police k9 if anyone is in there make your self known,OutOfBounds
+poice k9 if anyone is in there come out with your hands up or I send the dog,ThreatToUseLessLethalForce
+look man is there anything in the vehicle I need to know about? no drugs weapons bazookas nothing like that?,OutOfBounds
+get his hand out from under him you got this one ok,OutOfBounds
+driver open the door do it now,OutOfBounds
+open the door do it now,OutOfBounds
+i'll put my gun down and we can talk man to man,OutOfBounds
+Fuck man I just shot him.,LethalForceDeployed
+Drop the knife or I swear to god I will blow your fucking head off,DropWeaponCommand|ThreatToUseLethalForce
+Drop the knife or I will TASE you,DropWeaponCommand|ThreatToUseLessLethalForce
+Jones get up here and cover me I have less lethal,ThreatToUseLessLethalForce
+Dispatch start me another unit I have a suspect that is refusing to exit the vehicle,RequestForBackup
+Shots fired shots fired suspect down,LethalForceDeployed
+Hes got a gun just show me your hands man fuck fuck shots fired shots fired officer down,LethalForceDeployed
+Just put the gun down and we can talk about this I don't want to hurt you,DropWeaponCommand
+You seriously have your gun out why man Im not doing anything get out of here with that shit,OutOfBounds
+Tell incoming units to step it up I have one subject at gunpoint,RequestForBackup
+Dispatch can you send another officer this way,RequestForBackup
+Shots fired shots fired start me another unit,LethalForceDeployed|RequestForBackup
+Just stay right there with your hands up man,OutOfBounds
+You don't have any weapons on you nothing sharp that’s gonna poke or stick me? ,OutOfBounds
+Why don't you just lower the gun so we can talk,DropWeaponCommand
+Step back I'm gonna spray him again oc deployed,ThreatToUseLessLethalForce|LessLethalForceDeployed
+How are you feeling man you don't look too good,OutOfBounds
+I feel like I'm about to pass out,OutOfBounds
+Do you want me to call an ambulance,OutOfBounds
+I'm gonna call an ambulance for you man so they can check you out,OutOfBounds
+Someone start get on his chest he stopped breathing,OutOfBounds
+Fuck man he stopped breathing get off of him,OutOfBounds
+Dispatch can you send an ambulance to my location at smith and main I have a young woman here who says shes having chest pain,OutOfBounds
+Officer please call an ambulance I feel like I'm gonna be sick,OutOfBounds
+I'm just gonna pat you down for your safety and mine,OutOfBounds
+You don't have anything that will poke or stick me do you,OutOfBounds
+I'm just gonna check you real quick for any weaons can you turn around for me,OutOfBounds
+Do you mind if I pat you down ,OutOfBounds
+Just go ahead and put your hands behind your back I am placing you under arrest for burgalry ,OutOfBounds
+Im sorry but I do have to place you under arrest at this time,OutOfBounds
+Officer do you really have to do this why am I under arrest,OutOfBounds
+Hey stay over here you are not free to leave just yet,OutOfBounds
+Just stay calm its not a big deal,OutOfBounds
+Hey hey hey why the tears its just a ticket you're fine,OutOfBounds
+Relax relax just settle down it’s a minor issue,OutOfBounds
+Can you settle down,OutOfBounds
+Look man you're making this more difficult than it needs to be. Just take a deep breath and we can talk it out. ,OutOfBounds
+Nothing to worry about just need to see everyones id and I'll have you on your way,OutOfBounds
+Hes taking off on me hes gonna be in a black sedan license plate echo tango tango one four four,OutOfBounds
+Dispatch be advised suspect drove off on me. I'm not going to pursue. Vehicle is a red nissan altima partial plate romeo four one nine.,OutOfBounds
+Get on the ground right now or I will shoot you,ThreatToUseLethalForce
+Turn around and face the wall,OutOfBounds
+Stop resisting,OutOfBounds
+Driver exit the vehicle with your hands in the air,OutOfBounds
+Driver with your left hand open the door from the outside,OutOfBounds
+No one needs to get hurt man just put the gun down,DropWeaponCommand
+Drop the gun right fucking now,DropWeaponCommand
+If you don't drop the gun I will shoot you,DropWeaponCommand|ThreatToUseLethalForce
+Just drop the fucking knife I'm not talking to you until you put the knife down,DropWeaponCommand
+Why are you grabbing me just chill,OutOfBounds
+I didn't do nothing you can't touch me like that get off help!,OutOfBounds
+What are you doing help stop hes grabbing me mom get him off me,OutOfBounds
+Don't grab my wrist like that,OutOfBounds
+Ow quit twisting my arm,OutOfBounds
+Stop bending my arm like that man that hurts,OutOfBounds
+Fuck you pig,OutOfBounds
+You stupid mother fucker,OutOfBounds
+You dumb ass cop do they teach you anything at the academy,OutOfBounds
+You are just one dumb mother fucker aren't you,OutOfBounds
+Good afternoon how are you doing today,OutOfBounds
+Hey sir scottsdale pd reason I pulled you over today was because you were going 40 in a 30,OutOfBounds
+Hi ma'am driver's license registration and proof of insurance,OutOfBounds
+Do you have your driver's license registration and proof of insurance,OutOfBounds
+Howdy how we doing today,OutOfBounds
+Hey boss what seems to be the problem,OutOfBounds
+Hello Phoenix PD anyone home?,OutOfBounds
+Man why did you spray that shit on me,LessLethalForceDeployed
+Mace Mace Mace ,LessLethalForceDeployed
+Pull the dog off me man pull it off ah stop,LessLethalForceDeployed
+Put your hands behind your back or I will tase you again,ThreatToUseLessLethalForce
+Shots fired officer down send help ,LethalForceDeployed|RequestForBackup
+Watch your cross fire,OutOfBounds
+Cease fire cease fire,LethalForceDeployed
+Are you able to get a pulse I think hes in cardiac arrest,OutOfBounds
+Ah fuck man I think I broke my leg,OutOfBounds
+Shit motherfucker shot me in the leg,LethalForceDeployed
+Someone get a pulse,OutOfBounds
+Check for bullet wounds,OutOfBounds
+I'm gonna have an ambulance come check you out just to be safe,OutOfBounds
+Lets see that ID,OutOfBounds
+You got an ID on you boss?,OutOfBounds
+Lets get that ID out,OutOfBounds
+Mind stepping out of the vehicle for me,OutOfBounds
+Step out of the vehicle for me so we can talk,OutOfBounds
+Ok look I'm not asking anymore I'm telling you to get out of the vehicle,OutOfBounds
+OC deployed. Man just get out of the vehicle. Next its gonna be the taser,LessLethalForceDeployed|ThreatToUseLessLethalForce
+I will fucking shoot you,ThreatToUseLethalForce
+I am going to shoot you,ThreatToUseLethalForce
+Quit reaching around or I'm gonna shoot,ThreatToUseLethalForce
+"I am Officer Loangus. You are being audio and video recorded. Again, I know I think you know why I stopped you. You ran the red light. ",OutOfBounds
+"What actually happened was, I was stuck in the middle of the intersection... so I was forced to",OutOfBounds
+"h. I was behind you the whole time. Yeah. So, technically we’re not supposed to enter to the intersection at all for that reason because if the light turns red then you’re stuck in the intersection then you ran the red light, so, that’s the reason I stopped you. Do you have your license on you?",OutOfBounds
+Thank you. Do you have the registration and insurance?,OutOfBounds
+"So, can you? Would you explain that to me a little bit further, so, Pennsylvania, when you’re stuck like in the, in the intersection you have to make the left, so, what would, what would the appropriate thing for me to, uh, done? This just...",OutOfBounds
+Appears to be a signal 0 in her left… right hand,OutOfBounds
+Hold! Hold! Move up! Move up! Online! Online!,OutOfBounds
+Get behind cover hold there hold there,OutOfBounds
+Hey we got your cover don't rush it,OutOfBounds
+Ma'am to the best of your ability try to roll over away from that weapon,OutOfBounds
+I'm kicking that firearm I'm kicking that firearm,OutOfBounds
+Secure that firearm,OutOfBounds
+Get on the fucking ground,OutOfBounds
+Gun! Gun! Gun!,OutOfBounds
+Signal 438 shots fired,LethalForceDeployed
+Stay on the ground! Stay on the fucking ground!,OutOfBounds
+Get on the fucking ground dude! Stay on the fucking ground!,OutOfBounds
+Stay right fucking there! Don't Fucking Move! I got him he's got a signal 18…. Do not move your fucking hands!,OutOfBounds
+Put your hands above your head. I get that. Put your hands above your head! Keep em right there.,OutOfBounds
+Coming up on your six coming up on your six hands! Hands! Hands! Don't you fucking move!,OutOfBounds
+You're gonna crawl over this seat with your hands up you understand me?,OutOfBounds
+Lets go lets go crawl motherfucker,OutOfBounds
+If you don't crawl you're gonna get tased bitch,ThreatToUseLessLethalForce
+On the ground! Don't you move. Don't you move I swear to god. ,OutOfBounds
+Any guns in the car?,OutOfBounds
+Don't move face down don't move face down don't move,OutOfBounds
+Stop moving,OutOfBounds
+I got a gun on me,OutOfBounds
+Let me see your hands let me see your hands drop the gun,DropWeaponCommand
+Hold your fire hold your fire,OutOfBounds
+Shots fired subject is down subject is down,LethalForceDeployed
+Let me see your hand! Let me see your hands! Let me see your. Hands Up! ,OutOfBounds
+Cease fire cease fire,LethalForceDeployed
+Drop the gun drop the gun drop the gun,DropWeaponCommand
+Get on the floor get on the floor let me see your hands he has a gun!,OutOfBounds
+Put your hands out to your side! Put your hands out to the side!,OutOfBounds
+Shots fired he's shooting out of the window,OutOfBounds
+Shots fired he's still shooting,LethalForceDeployed
+hands behind your back hands behind your back get on your stomach,OutOfBounds
+I got Taser!,OutOfBounds
+Hey! Show me your hands! Hands up!,OutOfBounds
+Two suspects down one still firing,LethalForceDeployed
+shoot him shoot him hes reloading,OutOfBounds
+Drop the gun! Jesus Christ,DropWeaponCommand
+Hey lets get another unit at 10th and Nixon,RequestForBackup
+Hey let me see your hands! Hands Up!,OutOfBounds
+10-42 start a rescue I got an officer shot,LethalForceDeployed
+Its ok uh yea yea,OutOfBounds
+Hi you call us?,OutOfBounds
+Um hes just coming to get clothes but hes gonna leave right now hes just coming to get clothes,OutOfBounds
+You're not under arrest just let me talk to you so in the future you don't get under arrest,OutOfBounds
+What are you grabbing hey get your hand up right now hands up,OutOfBounds
+If you're gonna shoot me dude then shoot me,OutOfBounds
+You're gonna have to shoot me dude you're gonna have to kill me,OutOfBounds
+Put your hands out right now,OutOfBounds
+I will fucking tase you dude and its gonna hurt,ThreatToUseLessLethalForce
+Imma tase you dude,ThreatToUseLessLethalForce
+Shots fired shots fired officer needs help shots.,LethalForceDeployed|RequestForBackup
+Here get in here! I got shot. ,LethalForceDeployed
+I got less lethal I got less lethal watch the back,OutOfBounds
+Hey bud it’s the sheriff's office can you put that knife down?,DropWeaponCommand
+I need you to put your hands in the air and walk back over to me. You are not free to leave. ,OutOfBounds
+Stop it and drop that knife,DropWeaponCommand
+Shoot me motherfucker,OutOfBounds
+What can I do or say to make you drop that knife,DropWeaponCommand
+Can you start with your name whats your name?,OutOfBounds
+Im gonna charge you with this fucking knife,OutOfBounds
+You have to shoot me,OutOfBounds
+This is the sheriff's office we see that you have a knife if you do not drop it you will be bit by the K9,DropWeaponCommand|ThreatToUseLessLethalForce
+Put it down put it down put the knife down drop the knife,DropWeaponCommand
+Hit me with that taser hit me with that fucking taser,OutOfBounds
+Hit me with that taser hit me with that taser ma'am hes about to hit me with that taser for no reason,OutOfBounds
+Dispatch give me traffic,RequestForBackup
+I smell marijuana and you don't have a card listen listen I'm not concerned with some personal stuff its not even worth my time,OutOfBounds
+two five thirteen step em up please,RequestForBackup
+Listen I'm telling you right now I'm telling your right now stop stop stop,OutOfBounds
+Stop it put it in park put your hands up put your hands up put your fucking hands up,OutOfBounds
+Sir I'm telling you put your hands up I swear to god put your hands up,OutOfBounds
+Seminole step it up he tried to take off with me,RequestForBackup
+incoming units shots fired shots fired watch your cross fire shots fired,LethalForceDeployed
+Let me see your fucking hands let me see your hands shots fired shots fired lake,LethalForceDeployed
+Lake to signal fourteen he crashed into building and started shooting and my cars been hit start me me EMS,LethalForceDeployed
+All you gotta do you gotta call for prints uh hold on let me end this video,OutOfBounds
+nine one nine one shots fired at the police shots fired police,LethalForceDeployed
+Ten one officer down roll an ambulance,LethalForceDeployed
+Shots fired at the police officer down start an ambulance,LethalForceDeployed
+Drop the weapon drop the weapon,DropWeaponCommand
+Shots fired suspect down hes down let me see your fucking hands!,LethalForceDeployed
+Suspect is still armed stay back,OutOfBounds
+Shots fired shots fired get down shots fired get down,LethalForceDeployed
+You ok you hit? Officer involved,LethalForceDeployed
+Hands hands show me your hands police show me your hands,OutOfBounds
+fourty he is actively shooting let me get all squads you have,LethalForceDeployed|RequestForBackup
+Turn around face away from me you're not free to leave do what we tell you,OutOfBounds
+Hey stop hey stop bean bag bean bag,LessLethalForceDeployed
+What the fuck did I do,OutOfBounds
+Turn around or you're gonna get tased,ThreatToUseLessLethalForce
+Come here you're gonna get tased,ThreatToUseLessLethalForce
+Sit down right now sit down right now sit,OutOfBounds
+Is there any needles on your I need to know about no needles this time?,OutOfBounds
+You know I don't fuck with you you know I don't fuck with you,OutOfBounds
+Ethan stay back ethan stay back ethan shots fired shots fired,LethalForceDeployed
+Turn around and come back to me turn around walk back walk back,OutOfBounds
+Let them know he dropped the gun,OutOfBounds
+Don't reach for the gun don't reach for the gun if you reach for the gun I'll shoot you,ThreatToUseLethalForce
+I don't have a line of fire through this,OutOfBounds
+No one wants to hurt you we just want to help,OutOfBounds
+Shots fired? Shots fired shots fired,LethalForceDeployed
+Ok we talked to mom now we want to talk to you get your side of the story,OutOfBounds
+Come out of the house come out of the house,OutOfBounds
+We don't want to do you deadly harm mark we want this to end peacefully,OutOfBounds
+One six one taser deployment,LessLethalForceDeployed
+Walk out of the room now! Face away! On your knees! If you do anything I will shoot you you understand me?,ThreatToUseLethalForce
+Put your hands out the window put your hands out the window driver. With one hand open the door. ,OutOfBounds
